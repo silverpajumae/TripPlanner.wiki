@@ -1,8 +1,10 @@
 ## Roles
 
 #### Laura
+* Full stack development, testing
 
 #### Rando
+* Full stack development
 
 #### Silver
-* Wiki management
+* Full stack development, wiki management
