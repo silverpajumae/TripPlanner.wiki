@@ -2,6 +2,8 @@
 
 Attendees: Client, Silver, Rando
 
+Time: 11.01.2016 12:00
+
 Duration : ~15 minutes
 
 Topics discussed:
@@ -23,4 +25,17 @@ Decisions:
 
 ### Meeting 2
 
----meeting text here---
+Attendees:
+
+Time:
+
+Duration:
+
+Topics discussed:
+* Topic 1
+* Topic 2
+
+
+Decisions:
+* Decision 1
+* Decision 2
