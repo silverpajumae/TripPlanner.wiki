@@ -1,8 +1,8 @@
 ## Roles
 
-* Laura
+# Laura
 
-* Rando
+# Rando
 
-* Silver
-+ Wiki management
+# Silver
+* Wiki management
