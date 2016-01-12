@@ -5,4 +5,4 @@
 * Rando
 
 * Silver
-** Wiki management
++ Wiki management
