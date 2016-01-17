@@ -46,6 +46,27 @@ Decisions:
 * Should use shorest path algorithm.
 * We will meet again on 20.01.2016 at 12:00.
 
+
+
+### Meeting 3
+
+Attendees: 
+
+Time: 20.01.2016 12:00
+
+Duration: 
+
+Topics discussed:
+* 
+* 
+* 
+
+
+Decisions:
+*
+*
+*
+
 ----
 Notes from meeting nr.2
 -detailid milestone kohta paremini kirjeldada
