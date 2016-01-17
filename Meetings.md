@@ -25,20 +25,26 @@ Decisions:
 
 ### Meeting 2
 
-Attendees:
+Attendees: Client, Marlon, Laura, Rando, Silver
 
-Time:
+Time: 15.01.2016 12:00
 
-Duration:
+Duration: ~45 minutes
 
 Topics discussed:
-* Topic 1
-* Topic 2
+* What parts of Wiki should we improve?
+* How should we do the testing?
+* How we should handle errors?
+* What structure should we use?
+* When should we meet again?
 
 
 Decisions:
-* Decision 1
-* Decision 2
+* Details about milestone should be described more precisely, more issues should be added, project plan should be improved, should specify which approach we are using, should make a domain model.
+* Testing should be done with scripts.
+* Error handling with a message (for example wrong input, impossible to make on time etc).
+* Should use shorest path algorithm.
+* We will meet again on 20.01.2016 at 12:00.
 
 ----
 Notes from meeting nr.2
