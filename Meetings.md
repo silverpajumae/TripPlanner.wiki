@@ -63,9 +63,9 @@ Topics discussed:
 
 
 Decisions:
-*
-*
-*
+* 
+* 
+* 
 
 ----
 Notes from meeting nr.2
