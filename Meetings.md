@@ -65,5 +65,5 @@ Topics discussed:
 Decisions:
 * describe the input, output, if GUI is done, then describe that too. 3-4 mock-ups for GUI.  Even if don't have time for GUI, then still describe the GUI idea through the mock-ups. 
 * Count the stops. Later use the same function and order it by time.
-* Look the instructions for presentation. 1,5 min for 2-3 slides, explain problems, who is the client, introduction, describe the problem. Look the question in the final demo and answer these. 
+* Look the instructions for presentation. 1,5 min for 2-3 slides, explain problems, who is the client, introduction, describe the problem. Look the question in the final demo and answer these. Describe where did we get the data etc.
 
