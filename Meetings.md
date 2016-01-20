@@ -54,7 +54,7 @@ Attendees: Client, Rando, Silver
 
 Time: 20.01.2016 12:00
 
-Duration: 
+Duration: ~25 minutes
 
 Topics discussed:
 * What should be done about the mockups?
