@@ -50,36 +50,20 @@ Decisions:
 
 ### Meeting 3
 
-Attendees: 
+Attendees: Client, Rando, Silver
 
 Time: 20.01.2016 12:00
 
 Duration: 
 
 Topics discussed:
-* 
-* 
-* 
+* What should be done about the mockups?
+* How to deal with the minimum amount of stops?
+* How should we present the final demo?
 
 
 Decisions:
-* 
-* 
-* 
+* describe the input, output, if GUI is done, then describe that too. 3-4 mock-ups for GUI.  Even if don't have time for GUI, then still describe the GUI idea through the mock-ups. 
+* Count the stops. Later use the same function and order it by time.
+* Look the instructions for presentation. 1,5 min for 2-3 slides, explain problems, who is the client, introduction, describe the problem. Look the question in the final demo and answer these. 
 
-----
-Notes from meeting nr.2
--detailid milestone kohta paremini kirjeldada
--project plan- iga päva kohta on vaja tuua välja mis tahame valmis saada
--vaja täpsustada mis lähenemist kasutame arendamisel
--issuesid vaja juurde teha
--domain model teha doci jaoks(?)func.req alla, of the service time(?), vastavalt nendele väljadele mille järgi me kalkuleerima hakkame neid teekondasid.
--projekti enda kohta on vaja ka infot lisada wikisse
--igale teekonnale mis on vastuseks on vaja tuua välja liini nr ja mis kell peale ja mis kell maha ja kaua sõidad jne.
--sisendi basic kontroll peab ka olema tehtud (et ei hakka arvutama teekonda enne kui kontrollib sisendi väljasid üle)
--nädalapäevade ja nv erinevused (osad liinid ei sõida nv)
--päevade piiri ületamise asja ei tee ehk otsib teekondasid ainult vastava kuupäeva seest. 
- va juhul kui on ühe liiniga minek ning väljasõit on enne südaööd aga kohale jõuab peale südaööd.
-- mingid peened scriptid mis kontrolliksid test-case'sid. Ei tee päris vastuste kontrolli, vaid lihtsalt välja kutsuma meie programmi ja manuaalselt vaadata tulemus üle.
-- peame regama õisis sellele järeleksamile kui see kättesaadavaks tehakse
-- 25.01 kell 2 on deadline
