@@ -1,5 +1,3 @@
-# Mock-Up
-
 ## Command Line Tool
 
 When the program is run, it asks the user to input the Start stop (From), Destination stop (To) and the time.
