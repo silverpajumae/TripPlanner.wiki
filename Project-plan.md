@@ -22,3 +22,6 @@
   * Issues that do not contain information about an assignee can and must be resolved by any member of the development team.
   * Strategy for writing test will be coordinated by Heads of testing. First comes the code, later will come tests.
   * Definition. A task is DONE when the task's assignee has marked corresponding issue from the issue tracker to state 'Closed'.
+
+## Final deadline
+We plan on working on the functional requirements and non functional requirements. Also some tests will be written in the code. Mock ups will be finished and final presentation will be done. All the loose ends should be done for the final deadline. Work is done based on the issue tracker.
