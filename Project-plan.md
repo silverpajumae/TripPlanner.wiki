@@ -16,4 +16,9 @@
 * Team will have face-to-face meetings if needed.
 
 ## Work process
-* Every team member is able to commit changes.
+* The client is going to understand what we are building. For that we will be doing demo presentation.
+* We are using Scrum as a software development technique:
+  * Every team member is able to commit changes.
+  * Issues that do not contain information about an assignee can and must be resolved by any member of the development team.
+  * Strategy for writing test will be coordinated by Heads of testing. First comes the code, later will come tests.
+  * Definition. A task is DONE when the task's assignee has marked corresponding issue from the issue tracker to state 'Closed'.
